@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Data / model artifacts (large, regenerable — don't commit)
+skin_data/
+skin-diseases-image-dataset.zip
+dataset/
+checkpoints/
+exported/
