@@ -9,3 +9,5 @@ skin-diseases-image-dataset.zip
 dataset/
 checkpoints/
 exported/
+extra_data/
+*.zip
